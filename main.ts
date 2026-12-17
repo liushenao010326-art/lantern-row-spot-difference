@@ -31,6 +31,12 @@ const dossier = {
     'to mark found differences on both pictures, remaining counter, timer, ' +
     'miss penalty, hint with cooldown, star-rated level results. Fully ' +
     'offline, zero external assets, WebAudio-synthesized sounds.',
+  levels: 5,
+  differencesPerLevel: '5-8',
+  controls: 'click or tap to mark a difference on either picture',
+  scoring: 'time, misses and hints feed a 1-3 star rating per level',
+  offline: true,
+  externalAssets: 0,
   screenshots: list('screenshots'),
   files: [...list('game'), ...list('screenshots')],
 };
